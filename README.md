@@ -3,6 +3,8 @@
 **Учебный кейс** · [Отчёт PDF](SUBARU555.pdf) · [Расчёт на Python](analysis.py) · [SQL для SQLite](kpi.sql)
 
 ## Интерактивный дашборд
+ 
+**[Открыть дашборд](https://disabled52.github.io/subaru555-analysis/)** · [QR-код для презентации](qr.png)
 
 [Скачать для работы без интернета](https://raw.githubusercontent.com/disabled52/subaru555-analysis/main/docs/index.html) · [Данные CSV](docs/subaru.csv)
 
